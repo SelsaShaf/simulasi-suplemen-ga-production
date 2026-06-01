@@ -72,7 +72,7 @@ untuk menghasilkan generasi yang semakin baik dari waktu ke waktu.
 1. Clone repository ini
 
 ```bash
-git clone https://github.com/USERNAME/simulasi-suplemen-ga.git
+git clone https://github.com/SelsaShaf/simulasi-suplemen-ga-production.git
 cd simulasi-suplemen-ga
 ```
 
@@ -178,7 +178,7 @@ melalui antarmuka web.
 ## Demo dan Tautan
 
 - Demo aplikasi : https://www.gasuplemen.my.id
-- Repository    : https://github.com/USERNAME/simulasi-suplemen-ga
+- Repository    : https://github.com/SelsaShaf/simulasi-suplemen-ga-production.git
 - Video demo    : https://youtube.com/watch?v=XXXXXXXXX
 
 ---
