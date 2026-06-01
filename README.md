@@ -177,7 +177,7 @@ melalui antarmuka web.
 
 ## Demo dan Tautan
 
-- Demo aplikasi : https://namaproject.my.id
+- Demo aplikasi : https://www.gasuplemen.my.id
 - Repository    : https://github.com/USERNAME/simulasi-suplemen-ga
 - Video demo    : https://youtube.com/watch?v=XXXXXXXXX
 
