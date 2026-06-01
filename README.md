@@ -179,7 +179,7 @@ melalui antarmuka web.
 
 - Demo aplikasi : https://www.gasuplemen.my.id
 - Repository    : https://github.com/SelsaShaf/simulasi-suplemen-ga-production.git
-- Video demo    : https://youtube.com/watch?v=XXXXXXXXX
+- Video demo    : https://youtu.be/P-sfwt2d0mM
 
 ---
 
